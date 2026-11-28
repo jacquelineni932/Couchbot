@@ -1,0 +1,237 @@
+(footprint "Pulse_PA5120"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Pulse PA5120.xxxNLT power bead 17.3 x 14.0 x 6.5 mm; pads 1-2 winding, pad 3 mechanical tab (no electrical connection). Land pattern per Pulse P894.A.")
+	(tags "inductor PA5120 Vicor Picor")
+	(property "Reference" "REF**"
+		(at 0 -8.8 0)
+		(layer "F.SilkS")
+		(uuid "639f87b7-e17c-4e9c-8d69-f41f8494cfdb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Pulse_PA5120"
+		(at 0 8.8 0)
+		(layer "F.Fab")
+		(uuid "dec32365-1df8-4351-b202-9ebe78c48f3a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "289dce27-bbd6-4cb4-b15d-c666b03367b4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Pulse PA5120.xxxNLT power bead 17.3 x 14.0 x 6.5 mm; pads 1-2 winding, pad 3 mechanical tab (no electrical connection). Land pattern per Pulse P894.A."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7f8930ce-875f-46b5-a04c-f32c62a9ddbf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -8.65 -7)
+		(end 8.65 -7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "65188290-9f3b-44bf-abba-9b2dac0131d6")
+	)
+	(fp_line
+		(start 8.65 -7)
+		(end 8.65 7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "10886cbe-7eca-41d9-9c53-4ddd4ce233a5")
+	)
+	(fp_line
+		(start 8.65 7)
+		(end -8.65 7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6f7102e4-dc4a-4470-a20e-420d949cc176")
+	)
+	(fp_line
+		(start -8.65 7)
+		(end -8.65 -7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "43f8286d-b6dc-4e62-813e-98ed5963d855")
+	)
+	(fp_line
+		(start -9.15 -7.6)
+		(end 9.15 -7.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "48e0d41d-1a32-45a4-b687-81a8d781861a")
+	)
+	(fp_line
+		(start 9.15 -7.6)
+		(end 9.15 7.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2bafd9c0-ac5b-4d42-8685-3758514385f4")
+	)
+	(fp_line
+		(start 9.15 7.6)
+		(end -9.15 7.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2367fbcc-64c7-48cc-93c7-c0662bd4c877")
+	)
+	(fp_line
+		(start -9.15 7.6)
+		(end -9.15 -7.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ec73eae8-06bf-44f8-9ceb-316c7cdf9178")
+	)
+	(fp_line
+		(start -8.8 -3.8)
+		(end -8.8 7.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1fe3b035-c022-457d-8f97-0cf3831d369d")
+	)
+	(fp_line
+		(start 8.8 -3.8)
+		(end 8.8 7.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "819cff8d-d11d-4b71-9b55-dcc1ce097a61")
+	)
+	(fp_line
+		(start -8.8 7.15)
+		(end -1.85 7.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8253572b-3669-42e0-8578-520ed7be5b17")
+	)
+	(fp_line
+		(start 1.85 7.15)
+		(end 8.8 7.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "df568474-1f86-4cad-ac49-42f522c24f88")
+	)
+	(fp_line
+		(start -3.25 -7.15)
+		(end 3.25 -7.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "21c7c3c0-7449-4f42-beec-c4cd35d900bc")
+	)
+	(fp_circle
+		(center -8 -7.6)
+		(end -7.85 -7.6)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "d28641bd-4769-42ea-b0c1-bf3f7cb7298f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "53706cda-4e54-4373-b054-bab70552c93f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -5.45 -5.675)
+		(size 3.7 2.7)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "595d95d3-4713-4457-8055-fc396ae1a020")
+	)
+	(pad "2" smd rect
+		(at 5.45 -5.675)
+		(size 3.7 2.7)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "e80b90e1-8bd1-450f-a4c3-f5278b8fe652")
+	)
+	(pad "3" smd rect
+		(at 0 5.675)
+		(size 3 2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "5c31cdfa-9b2e-4832-b7b9-bda8c48909db")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/PA5120.481NLT.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

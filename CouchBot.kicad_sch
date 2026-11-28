@@ -6154,7 +6154,7 @@
 				)
 			)
 		)
-		(property "Value" "GT-USB-7051A"
+		(property "Value" "USB4105-GF-A"
 			(at 238.76 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6164,7 +6164,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7051x"
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 			(at 238.76 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6175,7 +6175,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+		(property "Datasheet" "https://gct.co/files/drawings/usb4105.pdf"
 			(at 238.76 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6186,7 +6186,7 @@
 				)
 			)
 		)
-		(property "Description" "USB 2.0-only 16P Type-C Receptacle. G-Switch GT-USB-7051A vertical, LCSC C2843970"
+		(property "Description" "USB 2.0-only 16P Type-C Receptacle. GCT USB4105-GF-A horizontal top-mount"
 			(at 238.76 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7901,7 +7901,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-C3-WROOM-02"
+		(property "Footprint" "couchbot:ESP32-C3-WROOM-02"
 			(at 77.47 76.835 0)
 			(hide yes)
 			(show_name no)
@@ -9767,7 +9767,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx03_Slide_9.78x9.8mm_W8.61mm_P2.54mm"
+		(property "Footprint" "Button_Switch_THT:SW_DIP_SPSTx03_Slide_9.78x9.8mm_W7.62mm_P2.54mm"
 			(at 246.38 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -11783,7 +11783,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal"
 			(at 220.98 157.48 0)
 			(hide yes)
 			(show_name no)

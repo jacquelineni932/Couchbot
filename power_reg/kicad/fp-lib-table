@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "power_reg") (type "KiCad") (uri "${KIPRJMOD}/power_reg.pretty") (options "") (descr "CouchBot power board footprints"))
+)

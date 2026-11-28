@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "power_reg") (type "KiCad") (uri "${KIPRJMOD}/power_reg.kicad_sym") (options "") (descr "CouchBot power board symbols"))
+)
