@@ -4125,9 +4125,16 @@
 		(at 177.8 73.66)
 		(uuid "cfa7ea84-e648-44a2-9b4e-14c2ee3f65a6")
 	)
-	(no_connect
-		(at 254 29.21)
-		(uuid "d3e1aaba-9314-47cf-afac-3ba811f925e3")
+	(label "VBUS"
+		(at 254 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0dc57cfc-0d29-4c14-b669-5c683fc1bd5f")
 	)
 	(no_connect
 		(at 137.16 71.12)
