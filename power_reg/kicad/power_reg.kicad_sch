@@ -4824,7 +4824,29 @@
 				)
 			)
 		)
-		(property "MPN" "Amass XT30UPB-M"
+		(property "DigiKey_PN" "5912-DFT-XT30UPB-M30.G.Y-ND"
+			(at 40.64 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KaiFeng Electronic"
+			(at 40.64 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DFT-XT30UPB-M30.G.Y"
 			(at 40.64 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5049,7 +5071,29 @@
 				)
 			)
 		)
-		(property "MPN" "Littelfuse SMCJ51A"
+		(property "DigiKey_PN" "18-SMCJ51A-ECT-ND"
+			(at 66.04 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 66.04 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMCJ51A-E"
 			(at 66.04 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -5207,7 +5251,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM188R72A104KA35D"
+		(property "DigiKey_PN" "490-3285-1-ND"
+			(at 78.74 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 78.74 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R72A104KA35D"
 			(at 78.74 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5255,7 +5321,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "FDMS86163P"
+		(property "Value" "MCAC25P10Y"
 			(at 146.05 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5288,7 +5354,29 @@
 				)
 			)
 		)
-		(property "MPN" "onsemi FDMS86163P"
+		(property "DigiKey_PN" "353-MCAC25P10Y-TPCT-ND"
+			(at 142.24 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MCC"
+			(at 142.24 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MCAC25P10Y-TP"
 			(at 142.24 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5412,6 +5500,39 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "311-100HRCT-ND"
+			(at 142.24 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100RL"
+			(at 142.24 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 142.24 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "17b8496b-ea1e-4317-9fd3-90445c200f57")
 		)
@@ -5472,6 +5593,39 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 129.54 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey_PN" "541-100KHCT-ND"
+			(at 129.54 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW0603100KFKEA"
+			(at 129.54 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay Dale"
 			(at 129.54 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -5552,7 +5706,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM188R71E224KA88D"
+		(property "DigiKey_PN" "490-3290-1-ND"
+			(at 99.06 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 99.06 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71E224KA88D"
 			(at 99.06 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5633,7 +5809,29 @@
 				)
 			)
 		)
-		(property "MPN" "onsemi MMSZ5242BT1G"
+		(property "DigiKey_PN" "MMSZ5242BT1GOSCT-ND"
+			(at 119.38 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 119.38 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MMSZ5242BT1G"
 			(at 119.38 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -5780,6 +5978,39 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "311-330KCRCT-ND"
+			(at 109.22 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07330KL"
+			(at 109.22 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 109.22 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0d2044ef-2c06-41b0-a5ab-91ba9c8e70aa")
 		)
@@ -5850,7 +6081,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM188R72A472KA01D"
+		(property "DigiKey_PN" "490-10739-1-ND"
+			(at 154.94 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 154.94 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R72A472KA01D"
 			(at 154.94 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5921,6 +6174,39 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 226.06 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey_PN" "311-47.0KCRCT-ND"
+			(at 226.06 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0747KL"
+			(at 226.06 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 226.06 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -6067,7 +6353,29 @@
 				)
 			)
 		)
-		(property "MPN" "Lite-On LTST-C191KRKT"
+		(property "DigiKey_PN" "160-1447-1-ND"
+			(at 226.06 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 226.06 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C191KRKT"
 			(at 226.06 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -6110,7 +6418,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -6489,7 +6797,29 @@
 				)
 			)
 		)
-		(property "MPN" "Vicor PI3526-00-LGIZ"
+		(property "DigiKey_PN" "1102-5680-ND"
+			(at 474.98 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vicor"
+			(at 474.98 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PI3526-00-LGIZ"
 			(at 474.98 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -6879,7 +7209,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -7006,7 +7336,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM188R71E224KA88D"
+		(property "DigiKey_PN" "490-3290-1-ND"
+			(at 505.46 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 505.46 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71E224KA88D"
 			(at 505.46 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -7087,7 +7439,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM1885C1H472JA01D"
+		(property "DigiKey_PN" "490-9669-1-ND"
+			(at 520.7 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 520.7 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1885C1H472JA01D"
 			(at 520.7 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -7234,7 +7608,29 @@
 				)
 			)
 		)
-		(property "MPN" "Susumu RG1608P-1112-B-T5"
+		(property "DigiKey_PN" "541-TNPW060311K1BEEACT-ND"
+			(at 538.48 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 538.48 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TNPW060311K1BEEA"
 			(at 538.48 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -7315,7 +7711,29 @@
 				)
 			)
 		)
-		(property "MPN" "Susumu RG1608P-102-B-T5"
+		(property "DigiKey_PN" "RG16P1.0KBCT-ND"
+			(at 538.48 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Susumu"
+			(at 538.48 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RG1608P-102-B-T5"
 			(at 538.48 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -7384,6 +7802,39 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 443.23 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey_PN" "311-1.00KHRCT-ND"
+			(at 443.23 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 443.23 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 443.23 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -7464,7 +7915,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM188R71H104KA93D"
+		(property "DigiKey_PN" "490-4779-1-ND"
+			(at 434.34 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 434.34 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71H104KA57D"
 			(at 434.34 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -7568,6 +8041,39 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "311-10.0KHRCT-ND"
+			(at 424.18 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 424.18 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 424.18 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "723a7daf-b4ae-440d-aa61-c002f30efa75")
 		)
@@ -7589,7 +8095,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -7690,7 +8196,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -7906,7 +8412,29 @@
 				)
 			)
 		)
-		(property "MPN" "TDK C3225X7S2A475K200AB"
+		(property "DigiKey_PN" "445-8912-1-ND"
+			(at 284.48 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 284.48 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7S2A475K200AE"
 			(at 284.48 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8053,7 +8581,29 @@
 				)
 			)
 		)
-		(property "MPN" "TDK C3225X7S2A475K200AB"
+		(property "DigiKey_PN" "445-8912-1-ND"
+			(at 299.72 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 299.72 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7S2A475K200AE"
 			(at 299.72 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8200,7 +8750,29 @@
 				)
 			)
 		)
-		(property "MPN" "TDK C3225X7S2A475K200AB"
+		(property "DigiKey_PN" "445-8912-1-ND"
+			(at 314.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 314.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7S2A475K200AE"
 			(at 314.96 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8347,7 +8919,29 @@
 				)
 			)
 		)
-		(property "MPN" "TDK C3225X7S2A475K200AB"
+		(property "DigiKey_PN" "445-8912-1-ND"
+			(at 330.2 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 330.2 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7S2A475K200AE"
 			(at 330.2 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8494,7 +9088,29 @@
 				)
 			)
 		)
-		(property "MPN" "TDK C3225X7S2A475K200AB"
+		(property "DigiKey_PN" "445-8912-1-ND"
+			(at 345.44 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 345.44 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7S2A475K200AE"
 			(at 345.44 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8641,7 +9257,29 @@
 				)
 			)
 		)
-		(property "MPN" "TDK C3225X7S2A475K200AB"
+		(property "DigiKey_PN" "445-8912-1-ND"
+			(at 360.68 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 360.68 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7S2A475K200AE"
 			(at 360.68 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8788,7 +9426,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM188R72A104KA35D"
+		(property "DigiKey_PN" "490-3285-1-ND"
+			(at 375.92 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 375.92 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R72A104KA35D"
 			(at 375.92 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8935,7 +9595,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM188R72A104KA35D"
+		(property "DigiKey_PN" "490-3285-1-ND"
+			(at 391.16 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 391.16 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R72A104KA35D"
 			(at 391.16 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -9082,7 +9764,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 284.48 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 284.48 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1210C225K1RACTU"
 			(at 284.48 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9229,7 +9933,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 299.72 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 299.72 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1210C225K1RACTU"
 			(at 299.72 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9376,7 +10102,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 314.96 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 314.96 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1210C225K1RACTU"
 			(at 314.96 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9523,7 +10271,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 330.2 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 330.2 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1210C225K1RACTU"
 			(at 330.2 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9670,7 +10440,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 345.44 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 345.44 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1210C225K1RACTU"
 			(at 345.44 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9817,7 +10609,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 360.68 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 360.68 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1210C225K1RACTU"
 			(at 360.68 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9964,7 +10778,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 375.92 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 375.92 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1210C225K1RACTU"
 			(at 375.92 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10111,7 +10947,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 391.16 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 391.16 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1210C225K1RACTU"
 			(at 391.16 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10258,7 +11116,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 406.4 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 406.4 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1210C225K1RACTU"
 			(at 406.4 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10405,7 +11285,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 421.64 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 421.64 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1210C225K1RACTU"
 			(at 421.64 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10486,7 +11388,29 @@
 				)
 			)
 		)
-		(property "MPN" "Pulse PA5120.481NLT"
+		(property "DigiKey_PN" "553-PA5120.481NLTCT-ND"
+			(at 510.54 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Pulse"
+			(at 510.54 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PA5120.481NLT"
 			(at 510.54 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -10780,7 +11704,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 530.86 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 530.86 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 530.86 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10927,7 +11873,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 546.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 546.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 546.1 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11074,7 +12042,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 561.34 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 561.34 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 561.34 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11221,7 +12211,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 576.58 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 576.58 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 576.58 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11368,7 +12380,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 591.82 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 591.82 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 591.82 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11515,7 +12549,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 607.06 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 607.06 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 607.06 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11662,7 +12718,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 622.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 622.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 622.3 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11809,7 +12887,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 637.54 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 637.54 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 637.54 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11956,7 +13056,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 652.78 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 652.78 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 652.78 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -12103,7 +13225,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 668.02 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 668.02 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 668.02 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -12250,7 +13394,29 @@
 				)
 			)
 		)
-		(property "MPN" "Littelfuse SMBJ15A"
+		(property "DigiKey_PN" "SMBJ15ALFCT-ND"
+			(at 683.26 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 683.26 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMBJ15A"
 			(at 683.26 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -12332,6 +13498,39 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 698.5 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey_PN" "311-10.0KHRCT-ND"
+			(at 698.5 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 698.5 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 698.5 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -12478,7 +13677,29 @@
 				)
 			)
 		)
-		(property "MPN" "Lite-On LTST-C191KGKT"
+		(property "DigiKey_PN" "160-1446-1-ND"
+			(at 698.5 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 698.5 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C191KGKT"
 			(at 698.5 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -12521,7 +13742,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -12825,7 +14046,29 @@
 				)
 			)
 		)
-		(property "MPN" "Amass XT30UPB-F"
+		(property "DigiKey_PN" "5912-DFT-XT30UPB-F30.G.Y-ND"
+			(at 40.64 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KaiFeng Electronic"
+			(at 40.64 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DFT-XT30UPB-F30.G.Y"
 			(at 40.64 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -13049,7 +14292,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GCM188R71H104KA57D"
+		(property "DigiKey_PN" "490-4779-1-ND"
+			(at 73.66 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 73.66 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71H104KA57D"
 			(at 73.66 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -13196,7 +14461,29 @@
 				)
 			)
 		)
-		(property "MPN" "Amass XT30UPB-F"
+		(property "DigiKey_PN" "5912-DFT-XT30UPB-F30.G.Y-ND"
+			(at 172.72 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KaiFeng Electronic"
+			(at 172.72 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DFT-XT30UPB-F30.G.Y"
 			(at 172.72 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -13420,7 +14707,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GCM188R71H104KA57D"
+		(property "DigiKey_PN" "490-4779-1-ND"
+			(at 205.74 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 205.74 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71H104KA57D"
 			(at 205.74 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -13567,7 +14876,29 @@
 				)
 			)
 		)
-		(property "MPN" "Amass XT30UPB-F"
+		(property "DigiKey_PN" "5912-DFT-XT30UPB-F30.G.Y-ND"
+			(at 304.8 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KaiFeng Electronic"
+			(at 304.8 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DFT-XT30UPB-F30.G.Y"
 			(at 304.8 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -13791,7 +15122,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GCM188R71H104KA57D"
+		(property "DigiKey_PN" "490-4779-1-ND"
+			(at 337.82 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 337.82 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71H104KA57D"
 			(at 337.82 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -13938,7 +15291,29 @@
 				)
 			)
 		)
-		(property "MPN" "Amass XT30UPB-F"
+		(property "DigiKey_PN" "5912-DFT-XT30UPB-F30.G.Y-ND"
+			(at 40.64 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KaiFeng Electronic"
+			(at 40.64 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DFT-XT30UPB-F30.G.Y"
 			(at 40.64 342.9 0)
 			(hide yes)
 			(show_name no)
@@ -14162,7 +15537,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GCM188R71H104KA57D"
+		(property "DigiKey_PN" "490-4779-1-ND"
+			(at 73.66 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 73.66 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71H104KA57D"
 			(at 73.66 342.9 0)
 			(hide yes)
 			(show_name no)
@@ -14309,7 +15706,29 @@
 				)
 			)
 		)
-		(property "MPN" "Amass XT30UPB-F"
+		(property "DigiKey_PN" "5912-DFT-XT30UPB-F30.G.Y-ND"
+			(at 172.72 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KaiFeng Electronic"
+			(at 172.72 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DFT-XT30UPB-F30.G.Y"
 			(at 172.72 342.9 0)
 			(hide yes)
 			(show_name no)
@@ -14533,7 +15952,29 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GCM188R71H104KA57D"
+		(property "DigiKey_PN" "490-4779-1-ND"
+			(at 205.74 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 205.74 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71H104KA57D"
 			(at 205.74 342.9 0)
 			(hide yes)
 			(show_name no)
@@ -14749,7 +16190,29 @@
 				)
 			)
 		)
-		(property "MPN" "JST SM02B-GHS-TB"
+		(property "DigiKey_PN" "455-1564-1-ND"
+			(at 459.74 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 459.74 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SM02B-GHS-TB(LF)(SN)"
 			(at 459.74 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -14880,6 +16343,39 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 459.74 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey_PN" "35-PREC002SAAN-RC-ND"
+			(at 459.74 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PREC002SAAN-RC"
+			(at 459.74 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins Connector Solutions"
 			(at 459.74 325.12 0)
 			(hide yes)
 			(show_name no)
@@ -15149,7 +16645,29 @@
 				)
 			)
 		)
-		(property "MPN" "JST SM04B-GHS-TB"
+		(property "DigiKey_PN" "455-1566-1-ND"
+			(at 629.92 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 629.92 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SM04B-GHS-TB(LF)(SN)"
 			(at 629.92 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -15400,7 +16918,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -15533,7 +17051,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -15666,7 +17184,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -15799,7 +17317,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -16138,6 +17656,39 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 731.52 421.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey_PN" "35-PREC002SAAN-RC-ND"
+			(at 731.52 421.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PREC002SAAN-RC"
+			(at 731.52 421.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins Connector Solutions"
 			(at 731.52 421.64 0)
 			(hide yes)
 			(show_name no)

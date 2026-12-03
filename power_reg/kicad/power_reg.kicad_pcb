@@ -170,6 +170,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ac2309b-c18c-4ab0-8d0c-d11a752dc63c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "87b4c92c-159f-45fd-8e82-8939a8785bd5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -193,7 +215,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -332,6 +354,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "178e9a27-be53-42b9-a635-fa81041a426a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5258dca8-a7dd-4bba-a9aa-21961f63b8aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -355,7 +399,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "MPN" "C1210C225K1RACTU"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -494,6 +538,32 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "5912-DFT-XT30UPB-F30.G.Y-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "85ab44ae-6be3-42f8-bbbb-18267455bde5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "KaiFeng Electronic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef87be28-2d54-49b4-95d6-0d8db3945ae3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(unlocked yes)
@@ -507,7 +577,7 @@
 				)
 			)
 		)
-		(property "MPN" "Amass XT30UPB-F"
+		(property "MPN" "DFT-XT30UPB-F30.G.Y"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -809,6 +879,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "21c61637-fc0a-489a-9131-61486a1c85f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "567ccfa0-7c65-49b7-ab5c-d82148f551d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -832,7 +924,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -995,7 +1087,7 @@
 		(path "/970ea459-fc33-4062-b716-dd4f9bda35d5")
 		(sheetname "/")
 		(sheetfile "power_reg.kicad_sch")
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -1160,6 +1252,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "490-3285-1-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c001ae3-f643-4145-9463-a52138435b9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "17a996fc-f225-472b-9124-3af1036ae64d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -1183,7 +1297,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM188R72A104KA35D"
+		(property "MPN" "GRM188R72A104KA35D"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -1320,6 +1434,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "490-4779-1-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eff03dc8-9a9e-4e43-80fd-ddda0c1fc7de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7cdc049-c417-4c83-bda1-ab0756e0c6a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -1343,7 +1479,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GCM188R71H104KA57D"
+		(property "MPN" "GCM188R71H104KA57D"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -1474,6 +1610,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cd1dfc78-a274-40f6-85e6-03897e1aa8c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey_PN" "311-10.0KHRCT-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b99b083f-a689-48cb-b807-848419d31182")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f894e00-af0f-47d1-8f0a-eb4cd6db8c66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a9b03fd-c5b6-4a04-8ad7-ae4dd84470e3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1630,6 +1799,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "445-8912-1-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28fdd8e0-c707-4707-897e-70cd72397068")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c4988c98-6492-4847-8574-5d19b254e75c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -1653,7 +1844,7 @@
 				)
 			)
 		)
-		(property "MPN" "TDK C3225X7S2A475K200AB"
+		(property "MPN" "C3225X7S2A475K200AE"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -1792,6 +1983,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c382245-9caf-4e70-9bf8-e05a251d6895")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99f1b788-8aa7-403b-ac26-47cf888e140e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -1815,7 +2028,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -1952,6 +2165,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "160-1447-1-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ca685e1f-809d-4e7c-b16d-79f763d4a640")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6e3661b-5e55-463e-8ca8-bd99b060c2c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -1975,7 +2210,7 @@
 				)
 			)
 		)
-		(property "MPN" "Lite-On LTST-C191KRKT"
+		(property "MPN" "LTST-C191KRKT"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2172,6 +2407,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "RG16P1.0KBCT-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ef974f5-0a28-424b-9404-08064d3f71ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Susumu"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2ed4278-73b7-469c-b9e8-a43f479f1885")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -2195,7 +2452,7 @@
 				)
 			)
 		)
-		(property "MPN" "Susumu RG1608P-102-B-T5"
+		(property "MPN" "RG1608P-102-B-T5"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2326,6 +2583,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d105c72e-82fb-4aff-b00a-2d9f9e532836")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey_PN" "311-47.0KCRCT-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d6ea295-7d53-43a0-bf14-ff7510346676")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0747KL"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "258d617a-1a17-4b00-8127-958e28eed961")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7082b36-947f-4c20-9d62-3f80bd32d19a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2482,6 +2772,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2662cdc1-94c1-42b8-bdf2-a9082991aaca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8e9fb70-2ebc-4231-a79c-6a71fff90099")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -2505,7 +2817,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "MPN" "C1210C225K1RACTU"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2671,7 +2983,7 @@
 		(path "/454a456a-2f0a-4442-983a-a5b7ce4804b9")
 		(sheetname "/")
 		(sheetfile "power_reg.kicad_sch")
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -2753,6 +3065,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "490-4779-1-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb531850-730f-4aab-9921-def0c94b3888")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0619a36b-08f0-41be-9ace-98eb00f840b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -2776,7 +3110,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GCM188R71H104KA57D"
+		(property "MPN" "GCM188R71H104KA57D"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2907,6 +3241,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "258ae6fc-0c86-4c4c-a381-45a060e00afb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey_PN" "541-100KHCT-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "adc0fb19-3657-44ca-a504-ce457ba03f8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW0603100KFKEA"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f309823b-199b-4988-a52b-5dfbf0e892ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df12fe1a-c39e-48b9-9a9e-cc9286708da8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3063,6 +3430,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1211f30-ac60-40fb-9fd7-63a748e6c28b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d28dbecb-77cb-4fd1-9721-be4eb59efb4a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -3086,7 +3475,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "MPN" "C1210C225K1RACTU"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3223,6 +3612,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "490-4779-1-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "903e9d62-f469-4946-90b4-1ae85a97937a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f574add2-7a46-4198-88e5-23039f5b03c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -3246,7 +3657,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GCM188R71H104KA57D"
+		(property "MPN" "GCM188R71H104KA57D"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3383,6 +3794,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "490-4779-1-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f4f6c83-94aa-4220-ba2f-02cdb6f8ce36")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7cc473d0-e37b-4d33-9123-a0fd3ea6e798")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -3406,7 +3839,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GCM188R71H104KA57D"
+		(property "MPN" "GCM188R71H104KA57D"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3544,6 +3977,30 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "1102-5680-ND"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a91c907-fc98-405b-8a87-b86feef6e9b7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Vicor"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59fa6194-b9f7-41b7-9e2f-bc8d0845fd49")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -3556,7 +4013,7 @@
 				)
 			)
 		)
-		(property "MPN" "Vicor PI3526-00-LGIZ"
+		(property "MPN" "PI3526-00-LGIZ"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -4659,6 +5116,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5d253da-d02a-439c-a07e-d9a76b491759")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30115be6-2c19-452d-bf6d-42e2b13aba2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -4682,7 +5161,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "MPN" "C1210C225K1RACTU"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4845,7 +5324,7 @@
 		(path "/f75d0711-ab23-4c28-a5ec-c151f9148cab")
 		(sheetname "/")
 		(sheetfile "power_reg.kicad_sch")
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -5036,7 +5515,7 @@
 		(path "/b9bc6ede-7d5f-431c-9890-e93f3d9ca0ed")
 		(sheetname "/")
 		(sheetfile "power_reg.kicad_sch")
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -5195,6 +5674,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "59f20ebe-7720-426f-b02f-4b6af6f9ab5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey_PN" "35-PREC002SAAN-RC-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a583957a-8157-44cf-b6d9-2b679a1aa77b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PREC002SAAN-RC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7630315c-cc50-432e-8ba2-7e63a8059210")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins Connector Solutions"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b71948d-0c05-4ced-9e1a-5362fb2c7f2f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5441,6 +5953,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "490-9669-1-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de972d4c-09e5-4354-b0f7-cff24b17945e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81695074-c2ef-4531-b96a-38c1a5e6c9c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -5464,7 +5998,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM1885C1H472JA01D"
+		(property "MPN" "GRM1885C1H472JA01D"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -5603,6 +6137,32 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "5912-DFT-XT30UPB-F30.G.Y-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e9c7d54-0d91-418a-befc-8d371b57db6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "KaiFeng Electronic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc318783-faad-4a58-8c24-3b3f744d26c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(unlocked yes)
@@ -5616,7 +6176,7 @@
 				)
 			)
 		)
-		(property "MPN" "Amass XT30UPB-F"
+		(property "MPN" "DFT-XT30UPB-F30.G.Y"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5918,6 +6478,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4c2c38c0-1ef1-4cb5-a5a7-f2c1d7f174fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aacfc998-8a57-4cbf-bae5-7b3a44e3581d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -5941,7 +6523,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6080,6 +6662,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42f7abc2-bb6e-47cb-8b6b-6311b78910fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fdc61f1a-07df-42b1-9e7d-3a97959dd9f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -6103,7 +6707,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6240,6 +6844,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "490-4779-1-ND"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5243909-1fd8-44ad-9710-d063ad12e254")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4df0cfe5-aca8-4c3b-aa2d-e2cea5278d74")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -6263,7 +6889,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM188R71H104KA93D"
+		(property "MPN" "GCM188R71H104KA57D"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6429,7 +7055,7 @@
 		(path "/737469aa-0dd9-4a0f-8afb-5568d8f0132f")
 		(sheetname "/")
 		(sheetfile "power_reg.kicad_sch")
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -6513,6 +7139,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6ad4ab7-bc75-4383-877a-01277b370418")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e8fd09a-7c12-4971-bbca-6190beea447c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -6536,7 +7184,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -6675,6 +7323,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "500b6099-483f-48e1-ae6a-60733a87ef98")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9636842b-dd68-4fe1-8fec-96a4e2794b73")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -6698,7 +7368,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "MPN" "C1210C225K1RACTU"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -6837,6 +7507,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2458fb72-fc6d-4aac-9394-53e1927bcc25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1da2e37-f142-4d97-ba0a-e97eb6a6aa24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -6860,7 +7552,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "MPN" "C1210C225K1RACTU"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6997,6 +7689,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "490-4779-1-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37dc9bc1-3ccf-4318-a532-ccb7ff8b84b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb4cb9ae-f73b-48c6-8d65-6347168be987")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -7020,7 +7734,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GCM188R71H104KA57D"
+		(property "MPN" "GCM188R71H104KA57D"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -7159,6 +7873,32 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "5912-DFT-XT30UPB-F30.G.Y-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f01cc981-ca5c-4185-ba5e-c879020f732b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "KaiFeng Electronic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c72f8dd2-65af-44e7-a325-ccd18759b70d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(unlocked yes)
@@ -7172,7 +7912,7 @@
 				)
 			)
 		)
-		(property "MPN" "Amass XT30UPB-F"
+		(property "MPN" "DFT-XT30UPB-F30.G.Y"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7472,6 +8212,39 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "35-PREC002SAAN-RC-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be4e5076-7ed4-4c3a-9fb4-39cb047fa893")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PREC002SAAN-RC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3700ee82-83cc-4e8c-a46b-a51b4e6a54e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins Connector Solutions"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec21141a-3bc6-4ecf-9caa-082f31da2b81")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -7714,6 +8487,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bdb1f7e9-716d-4436-8391-f06e0d8f6518")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10697509-ce47-4731-beae-1ee8b6d40527")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -7737,7 +8532,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "MPN" "C1210C225K1RACTU"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7900,7 +8695,7 @@
 		(path "/43da6559-eec7-448a-9ba6-ec82b2569239")
 		(sheetname "/")
 		(sheetfile "power_reg.kicad_sch")
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -8067,6 +8862,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e040819d-8cec-4e01-89ae-e1168cbc06e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f1f27e9-5234-4c08-94cf-6133e3b00374")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -8090,7 +8907,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -8229,6 +9046,32 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "MMSZ5242BT1GOSCT-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b287a49-45ce-43f3-84a3-fa6f6f64948e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a42ab107-e7c7-4c58-96bf-e13ab8c2a5cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 180)
 			(unlocked yes)
@@ -8242,7 +9085,7 @@
 				)
 			)
 		)
-		(property "MPN" "onsemi MMSZ5242BT1G"
+		(property "MPN" "MMSZ5242BT1G"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -8517,6 +9360,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "490-3285-1-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "894e6be8-9014-4672-a8bf-d478c59af1af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd711e4b-8435-439b-bc79-676e0a399bfa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -8540,7 +9405,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM188R72A104KA35D"
+		(property "MPN" "GRM188R72A104KA35D"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8679,6 +9544,32 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "5912-DFT-XT30UPB-M30.G.Y-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20135da8-05bf-47b9-b2af-0ff8d8394ffc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "KaiFeng Electronic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4601721-829d-4ccc-91d4-a4a75eaa9ccc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(unlocked yes)
@@ -8692,7 +9583,7 @@
 				)
 			)
 		)
-		(property "MPN" "Amass XT30UPB-M"
+		(property "MPN" "DFT-XT30UPB-M30.G.Y"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9003,6 +9894,39 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "311-100HRCT-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "97eb6855-758e-488b-a4f6-cb4fc10e7c89")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100RL"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e0d5dd3-e443-4249-9304-fc12b0a20132")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "da6678e5-fdb1-4493-96bc-3122aa125964")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -9153,6 +10077,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "445-8912-1-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d9b8d26f-0821-48e5-a538-a847eeeb280b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "607e3af4-e477-475b-a048-d6afc5648573")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -9176,7 +10122,7 @@
 				)
 			)
 		)
-		(property "MPN" "TDK C3225X7S2A475K200AB"
+		(property "MPN" "C3225X7S2A475K200AE"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -9314,6 +10260,30 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "553-PA5120.481NLTCT-ND"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a9b9e84-e9a2-4c22-97ad-c0aa47a6818d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Pulse"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8cf59294-d79c-4854-8568-d1e7bfbaeaec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -9326,7 +10296,7 @@
 				)
 			)
 		)
-		(property "MPN" "Pulse PA5120.481NLT"
+		(property "MPN" "PA5120.481NLT"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -9578,6 +10548,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "541-TNPW060311K1BEEACT-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5fb75cd6-dd64-4b03-bada-fb020a7fdc0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "763cf339-4603-4645-b6ba-fa399575522b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -9601,7 +10593,7 @@
 				)
 			)
 		)
-		(property "MPN" "Susumu RG1608P-1112-B-T5"
+		(property "MPN" "TNPW060311K1BEEA"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -9740,6 +10732,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "38b9904d-6e9e-4fda-b30f-3a8b2b43e28f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3487eae5-2be9-4a51-8b48-0b34b824037a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -9763,7 +10777,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9894,6 +10908,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "266cb7ef-b855-485b-8cf2-4973e2ef8fc4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey_PN" "311-330KCRCT-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "996c4a9d-c7c4-4cb0-8492-74fd8d7ba5ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07330KL"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07371ac5-9790-4647-b17c-e7d4887e077f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f0a19bc-a3a3-4f32-b4dd-09f97a983bf5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10050,6 +11097,32 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "5912-DFT-XT30UPB-F30.G.Y-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "885d5ad6-835b-41b6-93da-8f222df9129c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "KaiFeng Electronic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1208181-92c1-4d74-8d1a-824940333d70")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(unlocked yes)
@@ -10063,7 +11136,7 @@
 				)
 			)
 		)
-		(property "MPN" "Amass XT30UPB-F"
+		(property "MPN" "DFT-XT30UPB-F30.G.Y"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10363,6 +11436,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "490-3290-1-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "17d84a40-66dd-427e-84c4-92b4afbbe6e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10b00c4e-b806-4b07-b3d9-ba5a6326f9a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -10386,7 +11481,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM188R71E224KA88D"
+		(property "MPN" "GRM188R71E224KA88D"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -10552,7 +11647,7 @@
 		(path "/0d2c74d5-ed59-41a0-8c42-faf235cba213")
 		(sheetname "/")
 		(sheetfile "power_reg.kicad_sch")
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -10636,6 +11731,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "445-8912-1-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ca5b2a7-806c-40a9-8009-80f23b0de62a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b3692d4-d4bb-404c-b4fb-19fc8daf4c84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -10659,7 +11776,7 @@
 				)
 			)
 		)
-		(property "MPN" "TDK C3225X7S2A475K200AB"
+		(property "MPN" "C3225X7S2A475K200AE"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -10796,6 +11913,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "455-1564-1-ND"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae9300ca-7006-4a66-b2e8-ec73dd126d35")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f2c7ad3-3411-4254-ba29-fefd8c147b24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -10819,7 +11958,7 @@
 				)
 			)
 		)
-		(property "MPN" "JST SM02B-GHS-TB"
+		(property "MPN" "SM02B-GHS-TB(LF)(SN)"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -11199,7 +12338,7 @@
 				)
 			)
 		)
-		(property "Value" "FDMS86163P"
+		(property "Value" "MCAC25P10Y"
 			(at 0 3.5 180)
 			(layer "F.Fab")
 			(uuid "c0af838c-7924-46ba-81b3-09cf773cbb50")
@@ -11223,6 +12362,32 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "353-MCAC25P10Y-TPCT-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0218e66-ff40-46aa-83e8-e03dc2b84f9a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "MCC"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8cdda9d9-d201-4ac1-8553-c16f283a88ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 180)
 			(unlocked yes)
@@ -11236,7 +12401,7 @@
 				)
 			)
 		)
-		(property "MPN" "onsemi FDMS86163P"
+		(property "MPN" "MCAC25P10Y-TP"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -11591,6 +12756,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c796275c-f29a-4a55-971c-62b729771251")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "130c7f51-0573-4acb-9b10-ed7f2b47f525")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -11614,7 +12801,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "MPN" "C1210C225K1RACTU"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11751,6 +12938,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "490-3285-1-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "05baba30-05f8-4395-ab00-a835c727b6c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ed66278-1f27-41a0-9cb8-b53677cfdd1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -11774,7 +12983,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM188R72A104KA35D"
+		(property "MPN" "GRM188R72A104KA35D"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11940,7 +13149,7 @@
 		(path "/32920d3f-3a63-4e7f-bf6b-0c5472af7324")
 		(sheetname "/")
 		(sheetfile "power_reg.kicad_sch")
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -12024,6 +13233,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dcfab9dc-0891-45bf-9842-ae62d57e1cc9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5e3bbbd-052e-4e8d-b57a-5e92293689d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -12047,7 +13278,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -12186,6 +13417,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "445-8912-1-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aea6d268-c5d6-4a9f-8390-221a0e17cb0e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e9ff50d-3bef-4006-819c-c1f72abd18f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -12209,7 +13462,7 @@
 				)
 			)
 		)
-		(property "MPN" "TDK C3225X7S2A475K200AB"
+		(property "MPN" "C3225X7S2A475K200AE"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -12346,6 +13599,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "455-1566-1-ND"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6e29394-31bd-4a39-84d8-e2b794e6af5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f0cd097-2597-47e6-b7eb-9f8ea24ef2e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -12369,7 +13644,7 @@
 				)
 			)
 		)
-		(property "MPN" "JST SM04B-GHS-TB"
+		(property "MPN" "SM04B-GHS-TB(LF)(SN)"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -12789,6 +14064,32 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "18-SMCJ51A-ECT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3afb3d23-4793-4d26-80d4-383d93709b55")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9219d563-8d8b-423f-ba01-4863e95cf921")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 0)
 			(unlocked yes)
@@ -12802,7 +14103,7 @@
 				)
 			)
 		)
-		(property "MPN" "Littelfuse SMCJ51A"
+		(property "MPN" "SMCJ51A-E"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13078,6 +14379,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "490-10739-1-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df415c94-7263-45da-b9e2-d3e2ae8c5c8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fe7b8cde-630c-42e9-9e73-25104ab292b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -13101,7 +14424,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM188R72A472KA01D"
+		(property "MPN" "GRM188R72A472KA01D"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -13240,6 +14563,32 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "5912-DFT-XT30UPB-F30.G.Y-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1cf3148c-048b-4184-9499-db7ef05a13ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "KaiFeng Electronic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ddbe45e7-5294-4b37-9bbf-6277811cf733")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(unlocked yes)
@@ -13253,7 +14602,7 @@
 				)
 			)
 		)
-		(property "MPN" "Amass XT30UPB-F"
+		(property "MPN" "DFT-XT30UPB-F30.G.Y"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13555,6 +14904,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d149c971-61cc-46ba-a952-70fe0b4af21e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be7200d0-bcd8-492a-bfb3-bf1d05092820")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -13578,7 +14949,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "MPN" "C1210C225K1RACTU"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13717,6 +15088,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "445-8912-1-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be31cbbf-8dbd-4f06-a905-1381bcebe6ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "177cc3d4-c669-467f-b6ce-8edb1a59808b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -13740,7 +15133,7 @@
 				)
 			)
 		)
-		(property "MPN" "TDK C3225X7S2A475K200AB"
+		(property "MPN" "C3225X7S2A475K200AE"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -13871,6 +15264,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "99e548f4-2162-47aa-8baa-996033073218")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey_PN" "311-10.0KHRCT-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e59d396-b42c-4656-a533-0d48f3560a00")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "411f6c95-1b53-431b-8e7d-f8c137d13725")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "374fdea5-63a3-4009-9808-48266651f2e8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14027,6 +15453,32 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "SMBJ15ALFCT-ND"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aca6579c-a855-4349-92e7-f61df2ec61a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ec1d146-b04c-46fd-b063-78076435c8c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(unlocked yes)
@@ -14040,7 +15492,7 @@
 				)
 			)
 		)
-		(property "MPN" "Littelfuse SMBJ15A"
+		(property "MPN" "SMBJ15A"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -14345,7 +15797,7 @@
 		(path "/421d3b8e-9bbc-4c78-b4bd-52e6ebff0ccd")
 		(sheetname "/")
 		(sheetfile "power_reg.kicad_sch")
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -14429,6 +15881,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "445-C3225X7R1E226M250ABCT-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0438779f-7dae-4376-85fa-3ecc04c013ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "636a37b7-e6c6-4b22-8945-14e46eda437c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -14452,7 +15926,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER71E226KE15L"
+		(property "MPN" "C3225X7R1E226M250AB"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -14589,6 +16063,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "160-1446-1-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ce9421c-e861-41af-ab9a-cb916efe6cee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d53268a7-c31c-4853-be36-bd84855439cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -14612,7 +16108,7 @@
 				)
 			)
 		)
-		(property "MPN" "Lite-On LTST-C191KGKT"
+		(property "MPN" "LTST-C191KGKT"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14809,6 +16305,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "490-3290-1-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f1a6f58-d6b1-4087-90b7-caf41a5bfd11")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14a2be56-b78d-48c0-abf7-67a6ea09f9b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -14832,7 +16350,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM188R71E224KA88D"
+		(property "MPN" "GRM188R71E224KA88D"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14971,6 +16489,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "399-C1210C225K1RACTUCT-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9eaad6b9-35b5-4f99-9401-1713da9305c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1d089b8-e37a-4108-8b61-436666de364a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -14994,7 +16534,7 @@
 				)
 			)
 		)
-		(property "MPN" "Murata GRM32ER72A225KA35L"
+		(property "MPN" "C1210C225K1RACTU"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -15125,6 +16665,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c973faf1-e4f0-421d-9d24-de14b5467497")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey_PN" "311-1.00KHRCT-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aaee527b-b775-4dc7-927b-05777dc15213")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a4e6faa-7040-4444-b2c2-a0d0bd6cb09d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a31a94ca-f283-49e1-8e02-6482ddeb3d57")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15281,6 +16854,28 @@
 				)
 			)
 		)
+		(property "DigiKey_PN" "445-8912-1-ND"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46d40ab9-266e-461e-89db-c8827053aeb1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7769109c-6bbe-40af-9179-99f792857bf6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -15304,7 +16899,7 @@
 				)
 			)
 		)
-		(property "MPN" "TDK C3225X7S2A475K200AB"
+		(property "MPN" "C3225X7S2A475K200AE"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
