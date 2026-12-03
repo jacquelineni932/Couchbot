@@ -1,0 +1,10 @@
+(version 1)
+
+# Reverse-mount LED light windows (D1 POWER, D2 STATUS).
+# KiCad treats the NPTH window as a board edge, so the 0.5 mm board-edge
+# clearance would apply. The stock footprint puts the pads 0.175 mm from the
+# window; the window is narrowed to 1.6 mm wide so the gap is 0.275 mm. Relax the rule only for copper
+# near these two windows; the real board outline keeps 0.5 mm.
+(rule "Reverse-mount LED window"
+	(constraint edge_clearance (min 0.25mm))
+	(condition "(A.Pad_Type == 'NPTH, mechanical' && (A.memberOfFootprint('D1') || A.memberOfFootprint('D2'))) || (B.Pad_Type == 'NPTH, mechanical' && (B.memberOfFootprint('D1') || B.memberOfFootprint('D2')))"))
